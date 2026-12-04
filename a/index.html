@@ -8,18 +8,11 @@
     Telegram
   </title>
 
-  <meta name="title" content="Telegram">
   <meta name="description"
     content="Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.">
   <meta name="viewport"
-        content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no, viewport-fit=cover">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-title" content="Telegram">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Telegram">
+        content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="application-name" content="Telegram">
-  <meta name="msapplication-TileColor" content="#2b5797">
-  <meta name="msapplication-config" content="./browserconfig.xml">
   <meta name="theme-color" content="#ffffff">
   <meta name="google" content="notranslate">
 
@@ -31,65 +24,68 @@
   <meta property="og:title" content="Telegram">
   <meta property="og:description"
         content="Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.">
-  <meta property="og:image" content="./icon-192x192.png">
+  <meta property="og:image" content="https://webogram.org/a/icon-512x512.png">
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:card" content="summary">
   <meta property="twitter:url" content="https://webogram.org/a/">
   <meta property="twitter:title" content="Telegram">
   <meta property="twitter:description"
     content="Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.">
-  <meta property="twitter:image" content="./icon-192x192.png">
+  <meta property="twitter:image" content="https://webogram.org/a/icon-512x512.png">
 
   <link rel="canonical" href="https://webogram.org/a/">
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="icon" href="./favicon.ico" sizes="32x32">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192x192.png">
-  <link rel="alternate icon" href="./favicon.ico" type="image/x-icon">
-  <link rel="manifest" id="the-manifest-placeholder" href="./site.webmanifest">
+  <link rel="manifest" id="the-manifest-placeholder" href="./site.webmanifest" >
 
   <!-- Navigation opt-in must apply before parser-blocking scripts allow the first render -->
   <link rel="stylesheet" href="./view-transitions.css">
+  <!-- The last main wallpaper, served by the service worker, so the first paint already has it -->
+  <link rel="stylesheet" href="./wallpaper-snapshot.css">
+  <!-- The last islands layout, served the same way, for the elements at the start of `body` -->
+  <link rel="stylesheet" href="./skeleton-snapshot.css">
   <script  src="./redirect.js"></script>
+  <script  src="./initialChat.js"></script>
   <style>@layer reset,variables;@layer ui{@layer tablist,spinner,button,input,layout;}@layer components;</style>
-  <script type="module" crossorigin src="./assets/index-COfzSpK5.js"></script>
+  <script type="module" crossorigin src="./assets/index-BxSk3C-F.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
   <link rel="modulepreload" crossorigin href="./assets/core-wqAUrhUS.js">
-  <link rel="modulepreload" crossorigin href="./assets/fasterdom-DRWpgxOM.js">
-  <link rel="modulepreload" crossorigin href="./assets/teact-CCLgdY42.js">
-  <link rel="modulepreload" crossorigin href="./assets/colors-CLUyb-kU.js">
-  <link rel="modulepreload" crossorigin href="./assets/buffer-Bxh69E6y.js">
-  <link rel="modulepreload" crossorigin href="./assets/base64-_GGUqvD_.js">
-  <link rel="modulepreload" crossorigin href="./assets/useBackgroundMode-Dg7U25_X.js">
+  <link rel="modulepreload" crossorigin href="./assets/teact-DOeSUAjb.js">
+  <link rel="modulepreload" crossorigin href="./assets/colors-3CLLRd1t.js">
+  <link rel="modulepreload" crossorigin href="./assets/buffer-CJ4aTzVB.js">
+  <link rel="modulepreload" crossorigin href="./assets/base64-NShRejUv.js">
+  <link rel="modulepreload" crossorigin href="./assets/useBackgroundMode-BiEvSSBD.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CRzLMJPS.js">
-  <link rel="modulepreload" crossorigin href="./assets/usePriorityPlaybackCheck-D36y8iHL.js">
-  <link rel="modulepreload" crossorigin href="./assets/InputText-B0wfxq2T.js">
-  <link rel="modulepreload" crossorigin href="./assets/animation-DH7sDKCZ.js">
-  <link rel="modulepreload" crossorigin href="./assets/Transition-BCq0-LdR.js">
+  <link rel="modulepreload" crossorigin href="./assets/math-BFWfKrQs.js">
+  <link rel="modulepreload" crossorigin href="./assets/usePriorityPlaybackCheck-CYrQDzO2.js">
+  <link rel="modulepreload" crossorigin href="./assets/animatedAssets-BnbcNBIu.js">
+  <link rel="modulepreload" crossorigin href="./assets/device-DtUaxcTW.js">
+  <link rel="modulepreload" crossorigin href="./assets/gpuCanvas-CKsDZwR8.js">
+  <link rel="modulepreload" crossorigin href="./assets/animation-JioLkMML.js">
+  <link rel="modulepreload" crossorigin href="./assets/AnimatedIcon-DfaisFT5.js">
+  <link rel="modulepreload" crossorigin href="./assets/captureEscKeyListener-DZNekTq_.js">
+  <link rel="modulepreload" crossorigin href="./assets/systemFilesDialog-CCLmZAh5.js">
+  <link rel="modulepreload" crossorigin href="./assets/cycleRestrict-Bb2qNUJe.js">
+  <link rel="modulepreload" crossorigin href="./assets/imageResize-CXEC4rw5.js">
+  <link rel="modulepreload" crossorigin href="./assets/useMultiaccountInfo-CB4ej577.js">
+  <link rel="modulepreload" crossorigin href="./assets/aiComposeTones-DQ4Diswb.js">
+  <link rel="modulepreload" crossorigin href="./assets/reducers-DXpzwy-W.js">
   <link rel="modulepreload" crossorigin href="./assets/codeLanguages-CQGpvknJ.js">
-  <link rel="modulepreload" crossorigin href="./assets/useDebouncedCallback-CY66pOwG.js">
-  <link rel="modulepreload" crossorigin href="./assets/Loading-KInTFxb_.js">
-  <link rel="modulepreload" crossorigin href="./assets/usePrevious-CVkHG-KU.js">
-  <link rel="modulepreload" crossorigin href="./assets/wallpaperStorage-CVxXCuWV.js">
-  <link rel="modulepreload" crossorigin href="./assets/Checkbox-CixcTRwh.js">
-  <link rel="modulepreload" crossorigin href="./assets/messageSummary-gNzB_hA7.js">
-  <link rel="modulepreload" crossorigin href="./assets/DropdownMenu-Be1zlfjk.js">
-  <link rel="modulepreload" crossorigin href="./assets/launchMediaWorkers-D0TDYIEB.js">
-  <link rel="modulepreload" crossorigin href="./assets/lock-D7z7tpvz.js">
-  <link rel="stylesheet" crossorigin href="./assets/InputText-Cj69WUze.css">
-  <link rel="stylesheet" crossorigin href="./assets/Transition-giLYO1y3.css">
-  <link rel="stylesheet" crossorigin href="./assets/Loading-CzX-7jrR.css">
-  <link rel="stylesheet" crossorigin href="./assets/usePrevious-DnHdxjhC.css">
-  <link rel="stylesheet" crossorigin href="./assets/wallpaperStorage-EsrHDrpR.css">
-  <link rel="stylesheet" crossorigin href="./assets/Checkbox-BGTxtSJ6.css">
-  <link rel="stylesheet" crossorigin href="./assets/DropdownMenu-Dcls08u0.css">
-  <link rel="stylesheet" crossorigin href="./assets/lock-CFec2QyT.css">
-  <link rel="stylesheet" crossorigin href="./assets/index-BY00Q9CC.css">
+  <link rel="modulepreload" crossorigin href="./assets/useModuleLoader-DYagtOUT.js">
+  <link rel="modulepreload" crossorigin href="./assets/Checkbox-D83oo3Zg.js">
+  <link rel="modulepreload" crossorigin href="./assets/folderManager-D0Yw-bda.js">
+  <link rel="stylesheet" crossorigin href="./assets/animatedAssets-wE5SkoqJ.css">
+  <link rel="stylesheet" crossorigin href="./assets/AnimatedIcon-CfAgdjNr.css">
+  <link rel="stylesheet" crossorigin href="./assets/Checkbox-BJgxzhPZ.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BAEE2GT8.css">
 </head>
 
 <body id="root">
+  <div class="initial-folders-sidebar" aria-hidden="true"></div>
+  <div class="initial-left-column" aria-hidden="true"></div>
+  <div class="initial-right-column" aria-hidden="true"></div>
   <noscript>
     <video src="./nojs.mp4" class="nojs-video" muted loop autoplay playsinline disablePictureInPicture></video>
     <h1>Telegram Web</h1>
